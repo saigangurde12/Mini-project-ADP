@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Booking - Dream Travels</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .booking-container {
+            text-align: center;
+            padding: 40px;
+        }
+
+        form {
+            display: inline-block;
+            text-align: left;
+            border: 1px solid #ccc;
+            padding: 20px;
+            background: #f9f9f9;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 15px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Dream Travels</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="packages.html">Packages</a>
+            <a href="booking.html">Book Now</a>
+        </nav>
+    </header>
+
+    <div class="booking-container">
+        <h2>Book Your Trip</h2>
+
+        <form onsubmit="return submitForm()">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <label for="mobile">Mobile No:</label>
+            <input type="tel" id="mobile" pattern="[0-9]{10}" title="Please enter a valid 10-digit mobile number"
+                required>
+
+            <label for="location">Location (City/State):</label>
+            <input type="text" id="location" required>
+
+            <label for="package">Package:</label>
+            <input type="text" id="package" readonly>
+
+            <label for="date">Date:</label>
+            <input type="date" required>
+
+            <button type="submit">Confirm Booking</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
