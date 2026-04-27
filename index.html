@@ -1,39 +1,133 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Tours & Travels</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Travels — Explore The World</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
 </head>
 <body>
 
 <header>
-    <h1>Dream Travels</h1>
+    <a href="index.html" class="logo">
+        <h1>Dream Travels</h1>
+    </a>
     <nav>
-        <a href="index.html">Home</a>
+        <a href="index.html" class="active">Home</a>
         <a href="packages.html">Packages</a>
-        <a href="booking.html">Book Now</a>
+        <a href="booking.html" class="btn-primary">Book Now</a>
     </nav>
 </header>
 
 <section class="hero">
-    <h2>Explore the World with Us</h2>
-    <p>Best travel packages at affordable prices</p>
+    <h2>Connecting Travelers to <br> Dream Destinations</h2>
+    <p>Discover the best travel packages without hidden fees. Explore curated locations with expert guides for an unforgettable experience.</p>
+    <a href="packages.html" class="btn-secondary">Explore Packages</a>
+</section>
+
+<section class="categories">
+    <h2 class="section-title">Explore Locations</h2>
+    <p class="section-subtitle">Top destinations curated for your perfect getaway</p>
+    
+    <div class="categories-grid">
+        <a href="packages.html" class="category-card cat-munnar">
+            <div class="category-icon"><i class="ph-duotone ph-mountains"></i></div>
+            <h3>Munnar</h3>
+            <p>15+ Packages</p>
+        </a>
+        <a href="packages.html" class="category-card cat-manali">
+            <div class="category-icon"><i class="ph-duotone ph-snowflake"></i></div>
+            <h3>Manali</h3>
+            <p>12+ Packages</p>
+        </a>
+        <a href="packages.html" class="category-card cat-ooty">
+            <div class="category-icon"><i class="ph-duotone ph-tree"></i></div>
+            <h3>Ooty</h3>
+            <p>10+ Packages</p>
+        </a>
+        <a href="packages.html" class="category-card cat-darjeeling">
+            <div class="category-icon"><i class="ph-duotone ph-train"></i></div>
+            <h3>Darjeeling</h3>
+            <p>8+ Packages</p>
+        </a>
+        <a href="packages.html" class="category-card cat-shimla">
+            <div class="category-icon"><i class="ph-duotone ph-tent"></i></div>
+            <h3>Shimla</h3>
+            <p>20+ Packages</p>
+        </a>
+    </div>
+</section>
+
+<section class="features">
+    <h2 class="section-title">Why Choose Dream Travels?</h2>
+    <p class="section-subtitle">Built for travelers who value comfort and transparency</p>
+
+    <div class="features-grid">
+        <div class="feature-item">
+            <span class="feature-number">Transparent</span>
+            <h4>No Hidden Fees</h4>
+            <p>We connect you directly to the best accommodations and transport services. You pay exactly what you see.</p>
+        </div>
+        <div class="feature-item">
+            <span class="feature-number">Quality</span>
+            <h4>Curated Experiences</h4>
+            <p>Every itinerary is vetted and rated. From budget to luxury, know exactly what you are booking.</p>
+        </div>
+        <div class="feature-item">
+            <span class="feature-number">Support</span>
+            <h4>24/7 Assistance</h4>
+            <p>Our support team is always available during your trip. Travel with complete peace of mind.</p>
+        </div>
+    </div>
 </section>
 
 <section class="packages">
-    <h2>Popular Packages</h2>
-    <div class="card">
-        <h3>Goa Trip</h3>
-        <p>3 Days / 2 Nights</p>
-        <button onclick="bookNow('Goa Trip')">Book Now</button>
-    </div>
+    <h2 class="section-title">Featured Packages</h2>
+    <p class="section-subtitle">Handpicked experiences ready for you</p>
 
-    <div class="card">
-        <h3>Manali Trip</h3>
-        <p>5 Days / 4 Nights</p>
-        <button onclick="bookNow('Manali Trip')">Book Now</button>
+    <div class="packages-grid">
+        <div class="card">
+            <img src="https://picsum.photos/id/28/800/400" alt="Munnar">
+            <div class="card-content">
+                <div class="card-location">Kerala, India</div>
+                <div class="card-header">
+                    <h3>Munnar Trip</h3>
+                </div>
+                <p class="desc">3 Days / 2 Nights of lush tea gardens and breathtaking hills.</p>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <p>Starting from</p>
+                        <div class="price">$299</div>
+                    </div>
+                    <button onclick="window.location.href='booking.html'" class="btn-primary">Book Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/id/54/800/400" alt="Manali">
+            <div class="card-content">
+                <div class="card-location">Himachal Pradesh</div>
+                <div class="card-header">
+                    <h3>Manali Trip</h3>
+                </div>
+                <p class="desc">5 Days / 4 Nights exploring snowy peaks and ancient temples.</p>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <p>Starting from</p>
+                        <div class="price">$499</div>
+                    </div>
+                    <button onclick="window.location.href='booking.html'" class="btn-primary">Book Now</button>
+                </div>
+            </div>
+        </div>
     </div>
 </section>
+
+<footer>
+    <p>© 2025 Dream Travels. Made for Explorers.</p>
+</footer>
 
 <script src="script.js"></script>
 </body>

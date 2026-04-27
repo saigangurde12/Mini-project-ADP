@@ -1,58 +1,196 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Packages - Dream Travels</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Packages — Dream Travels</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-    <h1>Dream Travels</h1>
+    <a href="index.html" class="logo">
+        <h1>Dream Travels</h1>
+    </a>
     <nav>
         <a href="index.html">Home</a>
-        <a href="packages.html">Packages</a>
-        <a href="booking.html">Book Now</a>
+        <a href="packages.html" class="active">Packages</a>
+        <a href="booking.html" class="btn-primary">Book Now</a>
     </nav>
 </header>
 
 <section class="packages">
-    <h2>Our Tour Packages</h2>
-    
-    <div class="card">
-        <h3>Goa Trip</h3>
-        <p>3 Days / 2 Nights</p>
-        <p>Price: $299</p>
-        <button onclick="bookNow('Goa Trip')">Book Now</button>
-    </div>
+    <h2 class="section-title">All Tour Packages</h2>
+    <p class="section-subtitle">Browse our wide range of carefully planned itineraries</p>
 
-    <div class="card">
-        <h3>Manali Trip</h3>
-        <p>5 Days / 4 Nights</p>
-        <p>Price: $499</p>
-        <button onclick="bookNow('Manali Trip')">Book Now</button>
-    </div>
+    <div class="packages-grid">
+        <div class="card">
+            <img src="https://picsum.photos/id/28/800/400" alt="Munnar">
+            <div class="card-content">
+                <div class="card-location">Kerala, India</div>
+                <div class="card-header">
+                    <h3>Munnar Trip</h3>
+                </div>
+                <p class="desc">3 Days / 2 Nights of lush tea gardens and breathtaking hills.</p>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <p>Total Price</p>
+                        <div class="price">$299</div>
+                    </div>
+                    <button onclick="window.location.href='booking.html'" class="btn-primary">Book Now</button>
+                </div>
+            </div>
+        </div>
 
-    <div class="card">
-        <h3>Kerala Backwaters</h3>
-        <p>4 Days / 3 Nights</p>
-        <p>Price: $399</p>
-        <button onclick="bookNow('Kerala Backwaters')">Book Now</button>
-    </div>
+        <div class="card">
+            <img src="https://picsum.photos/id/54/800/400" alt="Manali">
+            <div class="card-content">
+                <div class="card-location">Himachal Pradesh</div>
+                <div class="card-header">
+                    <h3>Manali Trip</h3>
+                </div>
+                <p class="desc">5 Days / 4 Nights exploring snowy peaks and ancient temples.</p>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <p>Total Price</p>
+                        <div class="price">$499</div>
+                    </div>
+                    <button onclick="window.location.href='booking.html'" class="btn-primary">Book Now</button>
+                </div>
+            </div>
+        </div>
 
-    <div class="card">
-        <h3>Rajasthan Heritage</h3>
-        <p>7 Days / 6 Nights</p>
-        <p>Price: $699</p>
-        <button onclick="bookNow('Rajasthan Heritage')">Book Now</button>
-    </div>
+        <div class="card">
+            <img src="https://picsum.photos/id/29/800/400" alt="Ooty">
+            <div class="card-content">
+                <div class="card-location">Tamil Nadu</div>
+                <div class="card-header">
+                    <h3>Ooty Getaway</h3>
+                </div>
+                <p class="desc">4 Days / 3 Nights in the Queen of Hill Stations.</p>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <p>Total Price</p>
+                        <div class="price">$399</div>
+                    </div>
+                    <button onclick="window.location.href='booking.html'" class="btn-primary">Book Now</button>
+                </div>
+            </div>
+        </div>
 
-    <div class="card">
-        <h3>Andaman Islands</h3>
-        <p>6 Days / 5 Nights</p>
-        <p>Price: $899</p>
-        <button onclick="bookNow('Andaman Islands')">Book Now</button>
+        <div class="card">
+            <img src="https://picsum.photos/id/46/800/400" alt="Darjeeling">
+            <div class="card-content">
+                <div class="card-location">West Bengal</div>
+                <div class="card-header">
+                    <h3>Darjeeling Delight</h3>
+                </div>
+                <p class="desc">7 Days / 6 Nights experiencing Himalayan views and tea estates.</p>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <p>Total Price</p>
+                        <div class="price">$699</div>
+                    </div>
+                    <button onclick="window.location.href='booking.html'" class="btn-primary">Book Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/id/1036/800/400" alt="Shimla">
+            <div class="card-content">
+                <div class="card-location">Himachal Pradesh</div>
+                <div class="card-header">
+                    <h3>Shimla Retreat</h3>
+                </div>
+                <p class="desc">6 Days / 5 Nights in the classic colonial hill retreat.</p>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <p>Total Price</p>
+                        <div class="price">$899</div>
+                    </div>
+                    <button onclick="window.location.href='booking.html'" class="btn-primary">Book Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/id/1011/800/400" alt="Goa">
+            <div class="card-content">
+                <div class="card-location">Goa, India</div>
+                <div class="card-header">
+                    <h3>Goa Beach Holiday</h3>
+                </div>
+                <p class="desc">4 Days / 3 Nights of sun, sand, and vibrant nightlife.</p>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <p>Total Price</p>
+                        <div class="price">$349</div>
+                    </div>
+                    <button onclick="window.location.href='booking.html'" class="btn-primary">Book Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/id/1040/800/400" alt="Jaipur">
+            <div class="card-content">
+                <div class="card-location">Rajasthan, India</div>
+                <div class="card-header">
+                    <h3>Jaipur Royal Tour</h3>
+                </div>
+                <p class="desc">5 Days / 4 Nights exploring majestic forts and palaces.</p>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <p>Total Price</p>
+                        <div class="price">$449</div>
+                    </div>
+                    <button onclick="window.location.href='booking.html'" class="btn-primary">Book Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/id/211/800/400" alt="Kerala">
+            <div class="card-content">
+                <div class="card-location">Alleppey, Kerala</div>
+                <div class="card-header">
+                    <h3>Kerala Backwaters</h3>
+                </div>
+                <p class="desc">4 Days / 3 Nights in a luxury houseboat on serene waters.</p>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <p>Total Price</p>
+                        <div class="price">$599</div>
+                    </div>
+                    <button onclick="window.location.href='booking.html'" class="btn-primary">Book Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/id/1015/800/400" alt="Ladakh">
+            <div class="card-content">
+                <div class="card-location">Ladakh, India</div>
+                <div class="card-header">
+                    <h3>Ladakh Adventure</h3>
+                </div>
+                <p class="desc">7 Days / 6 Nights of breathtaking Himalayan landscapes.</p>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <p>Total Price</p>
+                        <div class="price">$999</div>
+                    </div>
+                    <button onclick="window.location.href='booking.html'" class="btn-primary">Book Now</button>
+                </div>
+            </div>
+        </div>
     </div>
 </section>
+
+<footer>
+    <p>© 2025 Dream Travels. Made for Explorers.</p>
+</footer>
 
 <script src="script.js"></script>
 </body>

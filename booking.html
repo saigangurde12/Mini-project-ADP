@@ -1,69 +1,90 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <title>Booking - Dream Travels</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now — Dream Travels</title>
     <link rel="stylesheet" href="style.css">
-    <style>
-        .booking-container {
-            text-align: center;
-            padding: 40px;
-        }
-
-        form {
-            display: inline-block;
-            text-align: left;
-            border: 1px solid #ccc;
-            padding: 20px;
-            background: #f9f9f9;
-        }
-
-        input {
-            width: 100%;
-            padding: 8px;
-            margin: 5px 0 15px;
-            box-sizing: border-box;
-        }
-    </style>
 </head>
 
 <body>
 
     <header>
-        <h1>Dream Travels</h1>
+        <a href="index.html" class="logo">
+            <h1>Dream Travels</h1>
+        </a>
         <nav>
             <a href="index.html">Home</a>
             <a href="packages.html">Packages</a>
-            <a href="booking.html">Book Now</a>
+            <a href="booking.html" class="active btn-primary">Book Now</a>
         </nav>
     </header>
 
     <div class="booking-container">
-        <h2>Book Your Trip</h2>
+        <h2>Complete Your Booking</h2>
+        <p class="subtitle">Secure your dream vacation in just a few steps</p>
 
-        <form onsubmit="return submitForm()">
-            <label for="name">Name:</label>
-            <input type="text" id="name" required>
+        <form action="#" method="POST"
+            onsubmit="event.preventDefault(); alert('Booking successful! We will contact you soon.'); window.location.href='index.html';">
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" required placeholder="e.g. John Doe">
+            </div>
 
-            <label for="email">Email:</label>
-            <input type="email" id="email" required>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="john@example.com">
+            </div>
 
-            <label for="mobile">Mobile No:</label>
-            <input type="tel" id="mobile" pattern="[0-9]{10}" title="Please enter a valid 10-digit mobile number"
-                required>
+            <div class="form-group">
+                <label for="phone">Mobile Number</label>
+                <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" placeholder="10-digit number">
+            </div>
 
-            <label for="location">Location (City/State):</label>
-            <input type="text" id="location" required>
+            <div class="form-group">
+                <label for="package">Select Destination Package</label>
+                <select id="package" name="package" required>
+                    <option value="" disabled selected>Select a package</option>
+                    <option value="Munnar">Munnar Trip - $299</option>
+                    <option value="Manali">Manali Trip - $499</option>
+                    <option value="Ooty">Ooty Getaway - $399</option>
+                    <option value="Darjeeling">Darjeeling Delight - $699</option>
+                    <option value="Shimla">Shimla Retreat - $899</option>
+                    <option value="Goa">Goa Beach Holiday - $349</option>
+                    <option value="Jaipur">Jaipur Royal Tour - $449</option>
+                    <option value="Kerala">Kerala Backwaters - $599</option>
+                    <option value="Ladakh">Ladakh Adventure - $999</option>
+                </select>
+            </div>
 
-            <label for="package">Package:</label>
-            <input type="text" id="package" readonly>
+            <div class="form-group">
+                <label for="date">Travel Date</label>
+                <input type="date" id="date" name="date" required>
+            </div>
 
-            <label for="date">Date:</label>
-            <input type="date" required>
+            <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <input type="number" id="guests" name="guests" min="1" max="20" required placeholder="1">
+            </div>
 
-            <button type="submit">Confirm Booking</button>
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">
+                    <strong>Terms & Conditions Acknowledgment:</strong><br>
+                    I confirm that all travelers are in suitable physical condition for this tour. I understand that
+                    Dream Travels is not liable for personal health emergencies and agree to the standard cancellation
+                    policies.
+                </label>
+            </div>
+
+            <button type="submit" class="btn-secondary submit-btn">Confirm Booking</button>
         </form>
     </div>
+
+    <footer>
+        <p>© 2025 Dream Travels. Made for Explorers.</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>
